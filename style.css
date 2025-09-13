@@ -1,0 +1,125 @@
+
+
+#main{
+    display: flex;
+    flex-direction:column;
+    
+}
+.cloud{
+    width:3500px;+
+    height:1500px;
+    background-color:skyblue;
+}
+
+.mount{
+    width:3500px;
+    height:700px;
+    background-color:skyblue;
+    display: flex;
+    flex-direction: row;
+    justify-content:start;
+}
+
+.mount1{
+    width: 1300px;
+    height:800px;
+    background-color:green;
+    transform: rotate(45deg);
+    margin-top:200px;
+    margin-right:100px;
+}
+.mount2{
+    width: 1300px;
+    height:1000px;
+    background-color:green ;
+        transform: rotate(45deg);
+        margin-left:20px ;
+}
+.mount22{
+    width: 1300px;
+    height:1000px;
+    background-color:green ;
+        transform: rotate(45deg);
+        margin-left:20px ;
+}
+
+.mount3{
+    width: 800px;
+    height: 700px;
+    background-color:green;
+        transform: rotate(45deg);
+            margin-top:200px;
+}
+.final{
+    width:3500px;
+    height:700px;
+    background-color:green;
+    display: flex;
+    flex-direction: row;
+
+}
+.mount11{
+    padding-bottom:100px;    
+}
+
+
+#sun{
+    background-color: rgb(235, 159, 7);
+    width: 100px;
+    height: 100px;
+    border-radius: 50%; 
+    margin-left: 750px;
+    margin-top: 600px;
+    position:relative;
+    animation:sun 10s linear infinite ;
+}
+
+@keyframes sun {
+    0%{
+     top:0;
+    }
+    50%{
+        bottom:10px;
+    }
+    75%{
+    top: 1500px;
+    background-color: orangered;
+    }
+    100%{
+        top:0;
+    }
+}
+
+#allcloud{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    flex-direction:column;
+}
+#cloud1{
+    position: relative;
+    animation:cloud1 10s linear infinite;
+    
+}
+
+@keyframes cloud1{
+    0%{
+        transform: translateX(0);
+    }100%{
+         transform: translateX(3000px);
+    }
+}
+#cloud2{
+    display: flex;
+    position:relative;
+    animation:cloud2 9s linear infinite ;
+    
+}
+
+@keyframes cloud2{
+    from{
+        transform: translateX(3000px);
+    }100%{
+         transform: translateX(0);
+    }
+}
